@@ -1,0 +1,17 @@
+# Catkin build output
+build/
+devel/
+install/
+.catkin_tools/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
